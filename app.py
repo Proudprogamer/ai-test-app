@@ -16,7 +16,7 @@ CART = []  # in-memory, single process
 
 
 def cart_total(items):
-    return round(sum(i["price"] * i["qty"] for i in items), 2)
+    return round(sum(i["price"] * i["quantity"] for i in items), 2)
 
 
 @app.get("/health")
